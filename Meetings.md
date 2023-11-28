@@ -9,6 +9,7 @@ Every Tuesday at 9:00 Pacific / 12:00 Eastern Time
 - [T 2023-11-28](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20231128)
 
 ## Past Meeting Notes
+- [T 2023-11-28](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20231128)
 - [T 2023-11-14](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20231114)
 - [T 2023-11-07](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20231107)
 - [T 2023-10-31](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20231031)
