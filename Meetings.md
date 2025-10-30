@@ -6,9 +6,10 @@ Every Tuesday at 11:00 Pacific / 14:00 Eastern Time
 [Meeting Join Link](https://zoom.us/j/92150123981?pwd=YnhuSXNxU2w4Z3VGc3lrUjRNSTBUZz09)
 
 ## Upcoming meeting:
-- [T 2025-10-23](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20251023)
+- [T 2025-10-30](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20251030)
 
 ## Past Meeting Notes
+- [T 2025-10-23](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20251023)
 - [T 2025-10-16](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20251016)
 - [T 2025-10-09](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20251009)
 - [T 2025-10-02](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20251002)
