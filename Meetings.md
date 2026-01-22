@@ -10,7 +10,7 @@ Every Tuesday at 11:00 Pacific / 14:00 Eastern Time
 
 ## Past Meeting Notes
 - [T 2026-01-22](Meeting-Notes-2026‐01‐22.md)
-- [T 2026-01-22](Meeting-Notes-2026‐01‐15.md)
+- [T 2026-01-15](Meeting-Notes-2026‐01‐15.md)
 - [T 2026-01-08](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20260108)
 - [T 2025-12-11](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20251211)
 - [T 2025-12-04](https://hackmd.io/@oidf-wg-authzen/wg-meeting-20251204)
