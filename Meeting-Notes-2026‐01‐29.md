@@ -1,4 +1,3 @@
-# Meeting Notes 2026-01-29
 
 ## Attendees
 * David Brossard
