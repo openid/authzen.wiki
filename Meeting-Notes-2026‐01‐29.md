@@ -1,7 +1,7 @@
 # Meeting Notes 2026-01-29
 
 ## Attendees
-* David Brossars
+* David Brossard
 * Alexandre Babeanu
 * Vladi Berger
 * George Fletcher
