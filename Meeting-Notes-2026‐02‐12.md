@@ -12,7 +12,7 @@
 * Chaithanya Yambari
 * Thomas Tran
 * Roland Baum
-* Add your name here...
+* Edmund Jay
 
 
 ## Agenda
@@ -97,4 +97,4 @@
 - AlexB - revive the use case doc
 - Atul - create proposal of MCP profile
 - AlexO - split up the certification spec into core and core+
-- DavidD - spec-ify the XACML profile
+- DavidB - spec-ify the XACML profile
