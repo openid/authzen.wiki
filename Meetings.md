@@ -9,7 +9,7 @@ Every Tuesday at 11:00 Pacific / 14:00 Eastern Time
 - [T 2026-02-19](Meeting-Notes-2026‐02‐19)
 
 ## Past Meeting Notes
-- [T 2026-02-19](Meeting-Notes-2026‐02‐19)
+- [T 2026-02-12](Meeting-Notes-2026‐02‐12)
 - [T 2026-02-05](Meeting-Notes-2026‐02‐05)
 - [T 2026-01-29](Meeting-Notes-2026‐01‐29)
 - [T 2026-01-22](Meeting-Notes-2026‐01‐22)
