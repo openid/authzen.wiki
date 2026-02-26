@@ -190,21 +190,24 @@ When MCP Server Cards become available, this field SHOULD also be included in th
 
 The following is a non-normative example of a `tools/list` response containing both a COAZ-compatible tool and a non-compatible tool:
 
-`{`  
-  `"tools": [`  
-    `{`  
-      `"name": "get_weather",`  
-      `"coaz": true,`  
-      `"title": "Weather Information Provider",`  
-      `// more response fields.`  
-    `},`  
-    `{`  
-      `"name": "get_local_weather",`  
-      `"title": "Get local area weather",`  
-      `// more response fields, not including a "coaz" field.`  
-    `}`  
-  `]`  
-`}`
+```JSON
+{
+  "tools": [
+    {
+      "name": "get_weather",
+      "coaz": true,
+      "title": "Weather Information Provider",
+      // more response fields.
+    },
+    {
+      "name": "get_local_weather",
+      "title": "Get local area weather",
+      // more response fields, not including a "coaz" field.
+    }
+  ]
+}
+
+```
 
 *Figure 2: Example tools/list response with COAZ declaration*  
 In this example, the `get_weather` tool is AuthZen compatible because it includes the `coaz` field set to `true`. The `get_local_weather` tool is not AuthZen compatible because it does not include a `coaz` field.
@@ -249,57 +252,63 @@ At least one field across the `subject` and `context` parameters MUST be derived
 
 The schema of the `x-coaz-mapping` object is as follows:
 
-`interface CoazMapping {`  
-  `resource: object;`  
-  `subject: object;`  
-  `context: object;`  
-  `action?: object;`  
-`}`
+```JSONSchema
+interface CoazMapping {
+  resource: object;
+  subject: object;
+  context: object;
+  action?: object;
+}
+```
 
 ### **4.5. Example**
 
 The following is a non-normative example of a complete tool definition with a COAZ mapping:
 
-`{`  
-  `"jsonrpc": "2.0",`  
-  `"id": 1,`  
-  `"result": {`  
-    `"tools": [`  
-      `{`  
-        `"name": "get_customer",`  
-        `"coaz": true,`  
-        `"description": "Get customer details",`  
-        `"inputSchema": {`  
-          `"type": "object",`  
-          `"properties": {`  
-            `"id": {`  
-              `"type": "string",`  
-              `"description": "The customer identifier"`  
-            `},`  
-            `"case": {`  
-              `"type": "string",`  
-              `"description": "The case being worked on by the agent"`  
-            `}`  
-          `},`  
-          `"x-coaz-mapping": {`  
-            `"resource": {`  
-              `"id": "$properties['id']",`  
-              `"type": "customer"`  
-            `},`  
-            `"subject": {`  
-              `"type": "user",`  
-              `"id": "$token['sub']"`  
-            `},`  
-            `"context": {`  
-              `"agent": "$token['client_id']",`  
-              `"case": "$properties['case']"`  
-            `}`  
-          `}`  
-        `}`  
-      `}`  
-    `]`  
-  `}`  
-`}`
+```JSON
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "tools": [
+      {
+        "name": "get_customer",
+        "coaz": true,
+        "description": "Get customer details",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "description": "The customer identifier"
+            },
+            "case": {
+              "type": "string",
+              "description": "The case being worked on by the agent"
+            }
+          },
+          "x-coaz-mapping": {
+            "resource": {
+              "id": "$properties['id']",
+              "type": "customer"
+            },
+            "subject": {
+              "type": "user",
+              "id": "$token['sub']"
+            },
+            "context": {
+              "agent": "$token['client_id']",
+              "case": "$properties['case']"
+            }
+          }
+        }
+      }
+    ]
+  }
+}
+
+
+```
 
 *Figure 3: Example COAZ tool definition with mapping*  
 In this example:
@@ -311,23 +320,25 @@ In this example:
 
 The resulting AuthZen Access Evaluation API request would be:
 
-`{`  
-  `"subject": {`  
-    `"type": "user",`  
-    `"id": "alice@example.com"`  
-  `},`  
-  `"action": {`  
-    `"name": "get_customer"`  
-  `},`  
-  `"resource": {`  
-    `"type": "customer",`  
-    `"id": "cust-12345"`  
-  `},`  
-  `"context": {`  
-    `"agent": "http://agentprovider.com/agent-app-id",`  
-    `"case": "case-67890"`  
-  `}`  
-`}`
+```JSON
+{
+  "subject": {
+    "type": "user",
+    "id": "alice@example.com"
+  },
+  "action": {
+    "name": "get_customer"
+  },
+  "resource": {
+    "type": "customer",
+    "id": "cust-12345"
+  },
+  "context": {
+    "agent": "http://agentprovider.com/agent-app-id",
+    "case": "case-67890"
+  }
+}
+```
 
 *Figure 4: Resulting AuthZen Access Evaluation request*
 
@@ -364,14 +375,17 @@ The `message` field of the JSON-RPC error object MAY be populated from the `cont
 
 The following is a non-normative example of an error response:
 
-`{`  
-  `"jsonrpc": "2.0",`  
-  `"id": 789,`  
-  `"error": {`  
-    `"code": -32401,`  
-    `"message": "Access denied: insufficient permissions for customer record"`  
-  `}`  
-`}`
+```JSON
+{
+  "jsonrpc": "2.0",
+  "id": 789,
+  "error": {
+    "code": -32401,
+    "message": "Access denied: insufficient permissions for customer record"
+  }
+}
+
+```
 
 *Figure 5: Example JSON-RPC error response for authorization denial*
 
