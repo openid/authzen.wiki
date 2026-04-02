@@ -43,8 +43,8 @@
 
 ## AOB
 - Michel: Which PDPs have native AuthZEN support? Interop is mostly proxies
- - Cerbos
- - IndyKite
+  - Cerbos
+  - IndyKite
 
 
 
