@@ -1,5 +1,7 @@
 # Meeting Notes 2026-04-02
 
+
+
 ## Attendees
 - Alex Olivier
 - Alex Babeanu
@@ -7,6 +9,8 @@
 - John Jiang
 - Vatsal Gupta
 - Atul Tulshibagwale (CrowdStrike)
+
+
 
 ## Agenda
 * Actions from last week
