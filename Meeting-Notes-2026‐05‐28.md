@@ -7,9 +7,9 @@
 ## Agenda
 - EIC recap?
 - Vote on Karl's profile
-- Obligations
-  -- How do deal with Boxcarred obligations?
-  -- Can we have obligations on Searches?
+- Obligations:
+* How do deal with Boxcarred obligations?
+* Can we have obligations on Searches?
 
 
 ## Notes
