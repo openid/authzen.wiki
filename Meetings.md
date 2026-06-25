@@ -6,9 +6,11 @@ Every Tuesday at 11:00 Pacific / 14:00 Eastern Time
 [Meeting Join Link](https://zoom.us/j/92150123981?pwd=YnhuSXNxU2w4Z3VGc3lrUjRNSTBUZz09)
 
 ## Upcoming meeting:
-- [T 2026-06-11](Meeting-Notes-2026‐06-11)
+- [T 2026-06-11](Meeting-Notes-2026‐07-02)
 
 ## Past Meeting Notes
+- [T 2026-06-11](Meeting-Notes-2026‐06-25)
+- [T 2026-06-11](Meeting-Notes-2026‐06-11)
 - [T 2026-06-04](Meeting-Notes-2026‐06-04)
 - [T 2026-05-28](https://github.com/openid/authzen/wiki/Meeting-Notes-2026%E2%80%9005%E2%80%9028)
 - [T 2026-05-14](Meeting-Notes-2026‐05-14)
