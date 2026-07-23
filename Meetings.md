@@ -1,14 +1,15 @@
 ## Meeting Info
-Every Tuesday at 11:00 Pacific / 14:00 Eastern Time
+Every Tuesday at 13:00 Pacific / 16:00 Eastern Time
 * [time zone converter](https://www.timeanddate.com/worldclock/converter.html?p1=234&p2=220&p3=64&p4=43&p5=1440&p6=78&p7=16&p8=170&p9=776&p10=236&p11=248&p12=240)
 * [OpenID Foundation Calendar](https://calendar.google.com/calendar/u/0/embed?src=o6vc2o4nrv8ihi1dng0l2rhfhs@group.calendar.google.com&ctz=America/Los_Angeles)
 
 [Meeting Join Link](https://zoom.us/j/92150123981?pwd=YnhuSXNxU2w4Z3VGc3lrUjRNSTBUZz09)
 
 ## Upcoming meeting:
-- [T 2026-07-23](Meeting-Notes-2026‐07-23)
+- [T 2026-07-30](Meeting-Notes-2026‐07-30)
 
 ## Past Meeting Notes
+- [T 2026-07-23](Meeting-Notes-2026‐07-23)
 - [T 2026-07-16](Meeting-Notes-2026‐07-16)
 - [T 2026-07-02](Meeting-Notes-2026‐07-02)
 - [T 2026-06-25](Meeting-Notes-2026‐06-25)
