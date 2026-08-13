@@ -6,9 +6,10 @@ Every Tuesday at 13:00 Pacific / 16:00 Eastern Time
 [Meeting Join Link](https://zoom.us/j/92150123981?pwd=YnhuSXNxU2w4Z3VGc3lrUjRNSTBUZz09)
 
 ## Upcoming meeting:
-
+- [T 2026-08-20](Meeting-Notes-2026‐08-20)
 
 ## Past Meeting Notes
+- [T 2026-08-13](Meeting-Notes-2026‐08-13)
 - [T 2026-07-30](Meeting-Notes-2026‐07-30)
 - [T 2026-07-23](Meeting-Notes-2026‐07-23)
 - [T 2026-07-16](Meeting-Notes-2026‐07-16)
