@@ -41,9 +41,7 @@
     - No - should be added to context
 - Atul: Would like to see goto a URL as an obligation as ARAP/AROP is too complicated
     - You could have a webhook obligation etc
-- MCP Ext - `_meta["io.modelcontextprotocol/trust-annotations"]`  - https://modelcontextprotocol.io/extensions/overview
-- 
--  
+- Decsion: Merge PR as is and then continue iterating 
 
 ## COAZ-MCP
 - AlexB: Agent identity should be out of scope. That is an OAuth problem. As long as we can reference token claims and map it then its not needed.
@@ -62,9 +60,11 @@
 - Jeff: Need for the OAuth mapping profile
 - Dave: Looking at putting the operator in the actor - for the service which runs, pull out the operator identity - then the PIPs got and resolve from that
 - AlexB: It is safe to rely on tokens as the underlying protocol requires
+- Decision: Point the threads at the OAuth profiles and try and align around those rather than requiring a `context.agent` field 
 - https://github.com/openid/authzen/issues/486 - AlexO to dig into 
     - https://modelcontextprotocol.io/specification/draft/basic/index#meta
 - AlexO: To share OpenAPI profile also
+- MCP Ext - `_meta["io.modelcontextprotocol/trust-annotations"]`  - https://modelcontextprotocol.io/extensions/overview
 
 
 ## Certification
