@@ -1,4 +1,12 @@
 # Attendees
+- Alex B
+- Omri
+- Karl
+- Dave H
+- Dave B
+- Roland
+- Michiel
+- Ofer
 
 # Agenda
 - Discuss .well-known conference participation (Feb 2027 in London, UK)
