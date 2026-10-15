@@ -27,15 +27,15 @@ New Member
 
 
 2. COAZ-MCP
-    - Latest MCP spec: [[PR #735](https://github.com/openid/authzen/pull/735)](https://github.com/openid/authzen/pull/735).
-    - `_meta` convention: [[PR #734](https://github.com/openid/authzen/pull/734)](https://github.com/openid/authzen/pull/734).
+    - Latest MCP spec: [PR #735](https://github.com/openid/authzen/pull/735).
+    - `_meta` convention: [PR #734](https://github.com/openid/authzen/pull/734).
     - Atul’s review; who to target for the implementor’s draft?
 
-3. Namespacing for actions in profiles [[Issue #739](https://github.com/openid/authzen/issues/739)](https://github.com/openid/authzen/issues/739)
+3. Namespacing for actions in profiles [Issue #739](https://github.com/openid/authzen/issues/739)
 
 5. Other spec work
-    -   Obligations  [[PR #697](https://github.com/openid/authzen/pull/697)](https://github.com/openid/authzen/pull/697): address Arjun’s comment.
-    -   ARAP: walkthrough with Carl, if available; status of the four-part split.
+    -   Obligations  [PR #697](https://github.com/openid/authzen/pull/697): address Arjun’s comment.
+    -   ARAP: walkthrough with Karl, if available; status of the four-part split.
     -   Omri’s items: confirm they’re ready to land.
 6.  Atul: IANA registration for AuthZEN
 7.  Atul: interops and OIDF .well-known
@@ -62,13 +62,13 @@ New Member
 - Omri - invited AlexO as owner of the github.com/authzen org; WG can take ownership of it. AlexO notes the buf page etc. is also reserved there so some shuffling needed.
 - Cerbos has two flavours: full coverage (incl. search) used for testing, and the service one is evaluation, evaluations + metadata.
 - Edmund - Cerbos image now incorporated into certification CI (not pushed to release yet).
-- DavidB - Serge is collecting quotes for an OpenID press release; David + AlexO will provide. Open to anyone else who has run the tests.
+- DavidB - Serj is collecting quotes for an OpenID press release; David + AlexO will provide. Open to anyone else who has run the tests.
 - Actions
     - Edmund create 7 separate issues
     - AlexO start folding agreed fixes into errata working branch
     - AlexO move schema/proto from https://github.com/authzen into OpenID repo, bind to spec as normative; check prior art in other WGs
     - AlexO speak to Gert about https://github.com/authzen
-    - AlexO + DavidB provide press release quotes to Serge
+    - AlexO + DavidB provide press release quotes to Serj
     - More PDPs test it
 
 
@@ -120,11 +120,11 @@ New Member
 ## OAuth
 - Omri - First PRs landed as draft (merged a couple of days ago, thanks AlexO for reviews).
 - Opened an issue: strong feedback that the profile should cover the authorize endpoint, not just token - scope will expand.
-- Carl's bot-generated feedback proposes a major restructure of the issuance profile into conformance levels (easy → advanced scenarios). Working through it privately; Omri has offered Carl co-editor (not yet accepted). Bot proposed ~80 PRs - won't be that; will batch into something digestible for the WG.
+- Karl's bot-generated feedback proposes a major restructure of the issuance profile into conformance levels (easy → advanced scenarios). Working through it privately; Omri has offered Karl co-editor (not yet accepted). Bot proposed ~80 PRs - won't be that; will batch into something digestible for the WG.
 
 
 ## Extenstions framework (apart of obligations)
-- Omri - document is too expansive - can be more concise. Reads as bot-written; largely lifted from Carl's gist. Core should be: here are the sanctioned ways to extend AuthZEN. Two types: mandatory-to-understand (bootstrap as currently described) and advisory (no bootstrap needed; spec already says ignore what you don't understand). Cut the rest.
+- Omri - document is too expansive - can be more concise. Reads as bot-written; largely lifted from Karl's gist. Core should be: here are the sanctioned ways to extend AuthZEN. Two types: mandatory-to-understand (bootstrap as currently described) and advisory (no bootstrap needed; spec already says ignore what you don't understand). Cut the rest.
 - AlexB - fair. Question about context - it is inconistent between evaluation, evaluations and search responses. Should be possible to have context at top level and detail level in all three. Possibly an errata topic.
 - Omri - prior meeting decided to preserve 1.0 and fit everything within it rather than protocol change; should stay consistent with that unless new data. Take offline.
 - Actions
