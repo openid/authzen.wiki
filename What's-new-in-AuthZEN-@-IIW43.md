@@ -139,8 +139,3 @@ Four areas extending 1.0:
 6. ARS re-queries the PDP with the approval → allow
 7. Gateway retries with the new token → allowed
 - Q (observability/debugging across many APIs): each system keeps logs. A big point is to stop agents banging their head against every door: metadata tells them how to ask correctly, and there's a defined path for user-in-the-loop approval
-
-## Resources
-- Slides for both sessions (this one and the 2pm AuthZEN 101) are in the IIW session notes/proceedings
-- AuthZEN Working Group page has interop results and OAuth+AuthZEN deep-dive notes
-- Posting to the mailing list needs the OpenID Foundation IPR agreement (you can sign as an individual)
