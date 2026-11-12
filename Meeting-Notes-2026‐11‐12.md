@@ -111,9 +111,6 @@ https://drive.google.com/file/d/14Oxnjxw72xYtv4PMVp2KD0Puidc3Q_QZ/view?usp=drive
 
 ## Action items
 - AlexO: add the MCP version to the COAZ MCP binding name and start the 15-day WG review
-- AlexO: open a GitHub tracking issue for the COAZ/CEL mapping question
-- AlexO: comment the agreed auth methods on #770 and add the evaluation semantics proposal to the scenario document
-- AlexO: share IIW session note links once the proceedings are published
 - Atul: open the IANA registries PR once Mike Jones signs off
 - Rahul: POPpy overview in an upcoming call
 - AlexB: Obligations update next week
