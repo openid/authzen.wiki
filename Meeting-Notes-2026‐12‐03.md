@@ -7,12 +7,10 @@
 * David McNeely (Delinea)
 * Karl McGuinness
 * Omri Gazitt
-* Roland Baum [confirm surname - transcript has "Roland Bonsai"]
+* Roland Baum
 * Edmund Jay
 * John Jiang
-* Rahul Raj (T-Mobile)
-
-Apologies: Atul Tulshibagwale, Alex Babeanu (Indykite), David Brossard (Axiomatics) [confirm]
+* Rahul Raj
 
 
 # Agenda
