@@ -11,8 +11,8 @@
 * Dave Hyland
 * Patrick Farry (RXM) - new
 * Atul Tulshibagwale
-* Roland Bonsi [confirm surname - 2026-12-03 notes had "Roland Baum"]
-* Patrick Parker (EmpowerID) [confirm affiliation]
+* Roland Bonsi 
+* Patrick Parker (Omada)
 * Rahul Raj (T-Mobile)
 
 
