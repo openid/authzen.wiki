@@ -80,7 +80,6 @@
     - PlainID - Vladi agreed
     - EmpowerID / Omada - Patrick Parker keen; Omri suggested Anishma too
     - Axiomatics - David Brossard (not on the call) to be approached
-- Bloomberg (Giulio's team) helped fund certification, but their PDP is an internal homegrown system, not a product - unlikely to certify. Edmund to let Gail know. AlexO to invite Giulio to the session anyway
 - Atul: has the program been presented on this call? Edmund presented the suite once or twice back in the summer
 - Omri: ~18-19 PDPs took part in past interops. Pick a date in early January, announce in advance, and have the chairs make sure someone from each attends
 - **Let's schedule a session for Edmund to present the harness again** - AlexO to coordinate a date with Edmund
