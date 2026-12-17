@@ -55,7 +55,7 @@
 
 ### Vote
 - Quorum - 13
-- Favor - 9 [transcript count was 8]
+- Favor - 9 
 - Abstain - 4
 - Object - 0
 - **Outcome: COAZ-RAR adopted as a WG draft.** Omri to open a PR moving it into the profiles subdirectory and updating the Makefile etc.
@@ -65,10 +65,8 @@
 - AlexO - AuthZEN covered in many sessions and in the opening keynote (within the first 10 minutes, as an example of moving up the hype cycle - photo in Slack)
 - AlexO - agents were the main theme. Reference architectures (Gartner's own and several vendors') pointed to policy engines with AuthZEN as the standard; Gartner's authorization management platform category is built around standards. OPA was mentioned in the same breath
 - AlexO - analysts we had never briefed in an AuthZEN capacity referenced it unprompted. Atul also covered it in his interop piece
-- Atul - introduced Omri/COAZ to Nat Krishnan on the sidelines; Nat was interested in COAZ [confirm - transcript has "Gozi"] [confirm spelling of Nat's surname]
+- Atul - introduced Omri/COAZ to Nat Krishnan on the sidelines; Nat was interested in COAZ
 - AlexO - propose a briefing for Gartner in the new year to bring them up to date on the WG's work; Eric, Nat and Zachary were keen. AlexO to lead
-- Patrick Farry was also there; will look up the OIDF participation agreement for people who have asked him about joining
-- Venue chat: Vegas felt sparse vs Grapevine, and was a week after re:Invent; booth traffic reportedly low (Vladi)
 
 
 # Certification (AlexO, Edmund) - need commitment to participate
@@ -136,16 +134,11 @@ AlexB: Present something in the new year (slide deck) with more detail based on 
 
 ## Action items
 - AlexO - review Omri's PRs on the COAZ-OpenAPI fork
-- AlexO - run the latest Cerbos release through the certification harness (w/c 22 Dec) and send Edmund the record
 - AlexO + Edmund - schedule an early-January certification session; announce in advance and invite the ~18-19 interop PDP implementers (incl. Giulio)
 - AlexO - organize a Gartner AuthZEN briefing in the new year (Eric, Nat, Zachary)
 - AlexO - put 2027 priorities on the 7 Jan agenda
 - Omri - PR adding COAZ-RAR to the profiles subdirectory (Makefile etc.)
 - AlexB - update #813 (SHOULD/MAY on search vs evaluations) and prepare a deck for January; confirm 7 Jan availability
-- Patrick Parker - post his comment on #813
-- AlexB, Vladi, Patrick Parker, Anishma, Atul - run implementations through the certification harness and send links
-- Edmund - let Gail know Bloomberg is unlikely to certify
-- Patrick Farry - share the OIDF participation agreement link
 - Atul - bring the OIDF-wide IANA registry to the January board meeting
 - Rahul - bring POPPY / AAuth gap analysis when ready
 - Everyone - send errata nitpicks now; review COAZ-RAR and the issuance drafts
